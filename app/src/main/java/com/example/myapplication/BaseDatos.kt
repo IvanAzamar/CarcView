@@ -13,7 +13,7 @@ System Computing Engineering
 copylef
 08/10/2025  at 18:13
 */
-//Holaaa commit
+//Holaaa commit soprsepreosp
 class BaseDatos(
     context: Context?,
     name: String?,
