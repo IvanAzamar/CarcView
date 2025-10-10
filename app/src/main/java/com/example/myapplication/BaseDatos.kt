@@ -31,8 +31,8 @@ class BaseDatos(
         oldVersion: Int,
         newVersion: Int
     ) {
-        db?.execSQL("DROP TABLE IF EXISTS alumno")
-        db?.execSQL("DROP TABLE IF EXISTS curso")
+        db?.execSQL("DROP TABLE IF EXISTS ALUMNO")
+        db?.execSQL("DROP TABLE IF EXISTS CURSO")
         onCreate(db)
     }
 }
