@@ -33,8 +33,9 @@
             <TextView
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
-                android:text="El CardView en Android es un contenedor visual que te permite mostrar información en forma de “tarjeta” con bordes redondeados, sombras y un diseño moderno, siguiendo las guías de Material Design.
-Se usa mucho para mostrar listas de datos (por ejemplo, con RecyclerView) o elementos destacados"
+                android:text="la modificacion de este cardview la hizo Pedro Rodriguez 4952
+                la modificacion de este cardview la hizo Pedro Rodriguez 4952
+la modificacion de este cardview la hizo Pedro Rodriguez 4952"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toEndOf="@id/img1"
                 tools:ignore="MissingConstraints" />
