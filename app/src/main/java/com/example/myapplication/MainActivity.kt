@@ -16,7 +16,7 @@ import org.jetbrains.annotations.ApiStatus
 import java.util.Locale
 //prueba 2
 class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
-    var tts: TextToSpeech?=null
+    var tts: TextToSpeech?=null //Se declara propiedad mutable de tipo speech y se inicializa en null
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
@@ -44,7 +44,7 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
             tts?.setLanguage(Locale("ES"))
             findViewById<TextView>(R.id.textView).text = "TextToSpeech disponible"
         }else{
-            findViewById<TextView>(R.id.textView).text = "TextToSpeech no disponible"
+            findViewById<TextView>(R.id.textView).text = "Lo sentimos, sTextToSpeech no disponible"
         }
         findViewById<ProgressBar>(R.id.progressBar).visibility=View.GONE
     }
