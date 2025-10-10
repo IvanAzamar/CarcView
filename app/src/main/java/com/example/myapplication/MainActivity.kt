@@ -49,5 +49,5 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
         findViewById<ProgressBar>(R.id.progressBar).visibility=View.GONE
     }
 
-
+//Aqui estuvo fortis fernando
 }
