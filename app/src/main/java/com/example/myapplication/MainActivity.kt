@@ -36,7 +36,7 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
         tts?.speak(text, TextToSpeech.QUEUE_FLUSH,null,"")
         }
         }
-//HOLASOYHEEDY
+//HOLASOYHEEDY HUHU
     }
 
     override fun onInit(status: Int) {
