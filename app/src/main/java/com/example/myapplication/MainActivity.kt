@@ -48,6 +48,6 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
         }
         findViewById<ProgressBar>(R.id.progressBar).visibility=View.GONE
     }
-
+//SOY EZEQUIEL SIH
 
 }
