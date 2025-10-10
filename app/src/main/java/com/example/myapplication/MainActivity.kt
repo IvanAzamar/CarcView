@@ -31,20 +31,20 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
 
         findViewById<Button>(R.id.button).setOnClickListener {
         if(text.isNotEmpty()){
-            Toast.makeText(this,"ingresa texto", Toast.LENGTH_SHORT).show()
+            Toast.makeText(this,"INGRESA TEXTO", Toast.LENGTH_SHORT).show()
         }else{
         tts?.speak(text, TextToSpeech.QUEUE_FLUSH,null,"")
         }
         }
-
+//HOLASOYHEEDY HUHU
     }
 
     override fun onInit(status: Int) {
         if(status==TextToSpeech.SUCCESS){
             tts?.setLanguage(Locale("ES"))
-            findViewById<TextView>(R.id.textView).text = "TextToSpeech disponible"
+            findViewById<TextView>(R.id.textView).text = "TextToSpeech si esta disponible"
         }else{
-            findViewById<TextView>(R.id.textView).text = "TextToSpeech no disponible"
+            findViewById<TextView>(R.id.textView).text = "TextToSpeech no esta disponible"
         }
         findViewById<ProgressBar>(R.id.progressBar).visibility=View.GONE
     }
