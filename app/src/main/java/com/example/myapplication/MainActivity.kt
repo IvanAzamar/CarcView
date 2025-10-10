@@ -25,7 +25,7 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
             val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
-        }
+        }//comentario de juan
         var text=findViewById<EditText>(R.id.editTextText).text.toString()
         tts= TextToSpeech(this,this)
 
