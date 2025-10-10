@@ -13,7 +13,7 @@ System Computing Engineering
 copylef
 08/10/2025  at 18:13
 */
-
+/*Prueba pull request */
 class BaseDatos(
     context: Context?,
     name: String?,
