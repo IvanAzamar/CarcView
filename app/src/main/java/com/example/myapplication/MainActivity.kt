@@ -31,14 +31,14 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
 
         findViewById<Button>(R.id.button).setOnClickListener {
         if(text.isNotEmpty()){
-            Toast.makeText(this,"ingresa texto", Toast.LENGTH_SHORT).show()
+            Toast.makeText(this,"ingresa texto por favor ", Toast.LENGTH_SHORT).show()
         }else{
         tts?.speak(text, TextToSpeech.QUEUE_FLUSH,null,"")
         }
         }
 
     }
-
+//Alan
     override fun onInit(status: Int) {
         if(status==TextToSpeech.SUCCESS){
             tts?.setLanguage(Locale("ES"))
