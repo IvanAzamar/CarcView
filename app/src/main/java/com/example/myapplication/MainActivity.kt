@@ -26,12 +26,13 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
         }
+        //Espero que ahora si funcione :')
         var text=findViewById<EditText>(R.id.editTextText).text.toString()
         tts= TextToSpeech(this,this)
 
         findViewById<Button>(R.id.button).setOnClickListener {
         if(text.isNotEmpty()){
-            Toast.makeText(this,"ingresa texto", Toast.LENGTH_SHORT).show()
+            Toast.makeText(this,"ingresa texto por favor  :)", Toast.LENGTH_SHORT).show()
         }else{
         tts?.speak(text, TextToSpeech.QUEUE_FLUSH,null,"")
         }

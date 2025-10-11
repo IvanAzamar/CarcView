@@ -17,7 +17,7 @@
         android:layout_height="wrap_content"
         android:text="Registro de Alumnos"
         android:textSize="40dp"
-        android:textColor="#0000ff"/>
+        android:textColor="#100575"/>
 
         <EditText
             android:id="@+id/matricula"
