@@ -37,7 +37,7 @@ class MainActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
         }
         }
 
-    }
+    } //Cuenca Espinoza Luis Angel
 
     override fun onInit(status: Int) {
         if(status==TextToSpeech.SUCCESS){
