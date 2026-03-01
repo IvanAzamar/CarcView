@@ -14,7 +14,7 @@ class Registro : AppCompatActivity() {
     val baseDatos= BaseDatos(this,"escuela",null,1)
     val db1 = baseDatos.writableDatabase
     val db2= baseDatos.readableDatabase
-
+// CLONADO DE CARDWIEW EMMANUEL GALVAN
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
